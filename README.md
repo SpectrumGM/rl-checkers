@@ -2,7 +2,7 @@
 
 A checkers engine in the style of DeepMind's AlphaZero
 
-**Play it in the browser:** https://rl-checkers.onrender.com/
+**Play it:** https://rl-checkers.onrender.com/
 
 ## Results
 
