@@ -56,7 +56,7 @@ final model and every 5th checkpoint; the full training output is in `training_l
 ## Layout
 
 ```
-game/checkers.py        rules: legal moves, mandatory captures, multi-jumps, kings, draw rule
+game/checkers.py        rules: legal moves, mandatory captures, multi-jumps, kings
 game/display.py         Pygame board with a live neural evaluation bar
 agents/                 random and minimax (alpha-beta) opponents
 training/model.py       policy/value CNN, board encoding, move encoding
